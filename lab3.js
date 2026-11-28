@@ -1,3 +1,5 @@
+//Bohdan Zui IM-65
+//Лабораторка 3
 //Рандомайзер
 let random = function(min, max) {
     if (max === undefined) {
