@@ -72,4 +72,23 @@ let max = function(matrix){
 
     return select;
 }
+
 console.log(max(massage));
+//7
+console.log("Sevent:\n")
+const persons = {
+    lenin_is_mushroom: { born: 1870, died: 1924 },
+    mao_aliexpress: { born: 1893, died: 1976 },
+    gandhi: { born: 1869, died: 1948 },
+    darth_hirohito: { born: 1901, died: 1989 },
+};
+let age_control = function(...args){
+    let age = {};
+    for (const name in persons){
+        const person = persons[name];
+        age[name] = person.died - person.born;
+    }
+    return age;
+}
+module.exports = {age_control};
+console.log(age_control(persons));
