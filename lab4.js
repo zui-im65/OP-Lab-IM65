@@ -1,3 +1,5 @@
+//Bohdan Zui IM-65
+//Лабораторка 4
 //1
 let sum = function(...args){
     console.log("First:\n")
